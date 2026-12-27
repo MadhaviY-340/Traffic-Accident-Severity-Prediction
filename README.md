@@ -85,16 +85,6 @@ road-accident-analysis/
 └── README.md                        # Project readme file
 ```
 
-## Contributing
-
-Contributions are welcome! Please create an issue to discuss any changes or improvements before submitting a pull request.
-
-## Acknowledgements
-
-- My college professors for their guidance and support.
-
----
-
 
 **Author**: Yeddula Madhavi
 
