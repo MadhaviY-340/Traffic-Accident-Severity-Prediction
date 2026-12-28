@@ -30,7 +30,7 @@ http://madhavi.pythonanywhere.com/
 
 1. Clone the repository:
     ```bash
-    git clone [https://github.com/MadhaviY-340/Traffic-Accident-Severity-Prediction.git](https://github.com/MadhaviY-340/Traffic-Accident-Severity-Prediction)
+    git clone [https://github.com/Madhaviyeddula/Traffic-Accident-Severity-Prediction.git](https://github.com/Madhaviyedddula/Traffic-Accident-Severity-Prediction)
     cd Traffic--Accident-Severity-Prediction
     ```
 
